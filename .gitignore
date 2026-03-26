@@ -1,0 +1,13 @@
+# Generated/intermediate gcode files (keep only the final working one)
+cable_winder.gcode
+cable_winder_clean.gcode
+cable_winder_crlf.gcode
+cable_winder_ad5m.gcode
+cable_winder_clean_ad5m.gcode
+
+# Temp files
+keychain_sample.gcode
+cube_sample.bin
+*.output
+__pycache__/
+.claude/
